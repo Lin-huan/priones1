@@ -1,0 +1,41 @@
+#ones-mf-root {
+  height: 100%;
+}
+
+.settings-page {
+  padding: 20px;
+  min-height: 100%;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.settings-page h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: #111827;
+}
+
+.settings-page .desc {
+  margin: 0 0 16px;
+  color: #4b5563;
+}
+
+.settings-page .actions {
+  margin-bottom: 12px;
+}
+
+.settings-page .doc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.json-result {
+  margin: 0;
+  padding: 12px;
+  max-height: 50vh;
+  overflow: auto;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #e5e7eb;
+  font-size: 12px;
+}

@@ -1,0 +1,35 @@
+service:
+  app_id: myplugin01
+  name: myplugin01
+  version: 1.0.0
+  description: myplugin01 settings plugin
+  mode: team
+  logo: null
+  language: nodejs
+  language_version: 16.13.0
+  host_version: 1.0.4
+  host_sub_version: 1.0.0
+  min_system_version: 3.5.0
+  auth: null
+  config: null
+  scope: 1
+  policy:
+    policy: simple
+    target: ''
+apis:
+  - type: addition
+    methods:
+      - POST
+    url: /hello
+    function: hello
+modules:
+  - id: settings-s8N6
+    title: myplugin01 Settings
+    moduleType: settings
+    enableMemoryRouter: true
+    entry: modules/settings-s8N6/index.html
+  - id: settings-create-property
+    title: 创建属性
+    moduleType: settings
+    enableMemoryRouter: true
+    entry: modules/settings-create-property/index.html
